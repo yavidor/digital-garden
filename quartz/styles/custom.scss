@@ -1,11 +1,17 @@
 @use "./variables.scss" as *;
 @use "./base.scss";
 
+// -- Morrowind Modding Wiki SCSS Modules for cooler things-- //
+ @use "./custom/infobox-callout.scss";
+ @use "./custom/image-adjustments.scss";
+ @use "./custom/callout-adjustments.scss";
+ @use "./custom/column-callout.scss";
+ @use "./custom/caption-callout.scss";
+
 :root {
   --nehoran-background: #050300;
   --nehoran-terminal: #ffb000;
 }
-
 // put your custom CSS here!
 * {
   direction: rtl;
