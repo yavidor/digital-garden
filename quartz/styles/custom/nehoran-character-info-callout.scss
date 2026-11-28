@@ -1,38 +1,45 @@
 @use "../base.scss";
 @use "../variables.scss" as *;
 
-/*----infobox callout----*/
-.callout[data-callout="infobox"] {
+/*----nehoran-character-info callout----*/
+.callout[data-callout="nehoran-character-info"] {
+
+  --color: #000;
+  --border: #ffd700; /* Gold from [nehoran-character] text */
+  --bg: #222;
   background-color: transparent;
   --callout-icon: none;
   float: right;
   width: 300px;
   margin: 0px 0px 10px 10px;
   padding: 5px;
+  border: 1px solid var(--border);
+  color: var(--color);
+  background-color: var(--bg);
 }
 
 /* mobile breakpoint */
 @media screen and ($mobile) {
-  .callout[data-callout="infobox"] {
+  .callout[data-callout="nehoran-character-info"] {
     width: 100%;
     float: none;
     margin: auto;
   }
 }
 
-/* stack infoboxes vertically with 'clear' */
-.callout[data-callout="infobox"] {
+/* stack nehoran-character-infoes vertically with 'clear' */
+.callout[data-callout="nehoran-character-info"] {
   clear: right;
 }
 
 /* Remove Callout Title */
-.callout[data-callout="infobox"] .callout-title {
+.callout[data-callout="nehoran-character-info"] .callout-title {
   display: none;
 }
 
 /* H2 Title - Full Width Streak */
-.callout[data-callout="infobox"] h2 {
-  width: 100%; /* Spans the full width of the infobox */
+.callout[data-callout="nehoran-character-info"] h2 {
+  width: 100%; /* Spans the full width of the nehoran-character-info */
   margin: 0; /* Removes margins that might shrink the 'streak' */
   box-sizing: border-box; /* Ensures padding doesn't push it outside the border */
   font-size: 17px;
@@ -44,7 +51,7 @@
 }
 
 /* H3 Title - Full Width Streak */
-.callout[data-callout="infobox"] h3 {
+.callout[data-callout="nehoran-character-info"] h3 {
   width: 100%;
   margin: 10px 0 0 0; /* Adds space above the streak, but keeps it full width */
   box-sizing: border-box;
@@ -54,21 +61,21 @@
   border-radius: 0px;
 }
 
-/* hide anchor in infobox headings so they remain centered */
-.callout[data-callout="infobox"] h2 a[role="anchor"],
-.callout[data-callout="infobox"] h3 a[role="anchor"] {
+/* hide anchor in nehoran-character-info headings so they remain centered */
+.callout[data-callout="nehoran-character-info"] h2 a[role="anchor"],
+.callout[data-callout="nehoran-character-info"] h3 a[role="anchor"] {
   display: none;
 }
 
 /* Spacing */
-.callout[data-callout="infobox"] p {
+.callout[data-callout="nehoran-character-info"] p {
   margin-block-start: 10px;
   margin-block-end: 0px;
   width: 100%;
 }
 
 /* Image */
-.callout[data-callout="infobox"] img {
+.callout[data-callout="nehoran-character-info"] img {
   display: block;
   margin-left: auto;
   margin-right: auto;
@@ -76,20 +83,20 @@
 }
 
 /* Table */
-.callout[data-callout="infobox"] table {
+.callout[data-callout="nehoran-character-info"] table {
   margin: auto;
   width: 100%;
   font-size: 16px;
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.callout[data-callout="infobox"] th {
+.callout[data-callout="nehoran-character-info"] th {
   padding-left: 12px;
   padding-right: 0px;
   vertical-align: top;
 }
 
-.callout[data-callout="infobox"] td {
+.callout[data-callout="nehoran-character-info"] td {
   padding-left: 12px;
   padding-right: 0px;
   vertical-align: top;
