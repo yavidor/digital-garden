@@ -42,9 +42,9 @@ text {
 
 // put your custom CSS here!
 .callout {
-  &[data-callout="rampant"] {
+  &[data-callout="nehoran-character"] {
     --color: #000;
-    --border: #ffd700; /* Gold from [Rampant] text */
+    --border: #ffd700; /* Gold from [nehoran-character] text */
     --bg: #222;
 
     width: 300px;
@@ -58,11 +58,11 @@ text {
     margin: -10px 10px 10px 10px;
   }
 
-  &[data-callout="rampant"] .callout-icon {
+  &[data-callout="nehoran-character"] .callout-icon {
     display: none;
   }
 
-  &[data-callout="rampant"] .callout-title {
+  &[data-callout="nehoran-character"] .callout-title {
     font-size: 16px;
     font-weight: bold;
     background-color: #ffd700;
@@ -72,33 +72,33 @@ text {
     margin: -10px -10px 10px -10px;
   }
 
-  &[data-callout="rampant"] .callout-content {
+  &[data-callout="nehoran-character"] .callout-content {
     padding: 5px 0;
   }
 
-  &[data-callout="rampant"] .callout-content h3 {
+  &[data-callout="nehoran-character"] .callout-content h3 {
     font-size: 14px;
     margin: 5px 0;
   }
 
-  &[data-callout="rampant"] .callout-content p {
+  &[data-callout="nehoran-character"] .callout-content p {
     margin: 5px 0;
   }
 
-  &[data-callout="rampant"] .callout-content img {
+  &[data-callout="nehoran-character"] .callout-content img {
     max-width: 100%;
     height: auto;
     border: 1px solid var(--border);
   }
 
   @media (max-width: 600px) {
-    &[data-callout="rampant"] {
+    &[data-callout="nehoran-character"] {
       float: none;
       width: 100%;
       margin: 10px 0;
     }
 
-    &[data-callout="rampant"] .callout-title {
+    &[data-callout="nehoran-character"] .callout-title {
       margin: 0;
     }
   }
