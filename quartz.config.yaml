@@ -48,8 +48,6 @@ configuration:
     enableRSS: true
   frontmatter:
     enabled: true
-  fonts:
-    enabled: false
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -238,8 +236,8 @@ plugins:
     layout:
       position: afterBody
       priority: 50
-  # - source: "@quartz-community/recent-notes"
-  # enabled: true
+  - source: "@quartz-community/recent-notes"
+    enabled: true
   - source: "@quartz-community/spacer"
     enabled: true
     options: {}
