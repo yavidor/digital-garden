@@ -48,6 +48,8 @@ configuration:
     enableRSS: true
   frontmatter:
     enabled: true
+  fonts:
+    enabled: false
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
