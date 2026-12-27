@@ -54,7 +54,7 @@ jobs:
         run: npm run check
 
       - name: Clone notes
-        run: rm -rf content && git clone --depth 1 https://${{ secrets.NOTES_ACCESS_TOKEN }}@github.com/yavidor/obsidian.git content
+        run: rm -rf content && git clone https://${{ secrets.NOTES_ACCESS_TOKEN }}@github.com/yavidor/obsidian.git content
 
       - name: Prepare Environment Secrets
         env:
