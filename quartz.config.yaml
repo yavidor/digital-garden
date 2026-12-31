@@ -258,6 +258,12 @@ plugins:
       adaptiveColors: true
     # embedFontCss: true
     order: 19
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
 layout:
   groups:
     toolbar:
@@ -281,5 +287,7 @@ layout:
         - reader-mode
       positions:
         right: []
+    excalidraw:
+      template: default
     canvas: {}
     bases: {}
